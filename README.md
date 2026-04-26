@@ -17,7 +17,7 @@ Traces cryptocurrency flows from hack transactions, showing:
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/postmortem-trace.git
+git clone https://github.com/haghfizzuddin/postmortem-trace.git
 cd postmortem-trace
 
 # Create and activate virtual environment
